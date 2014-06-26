@@ -1,4 +1,4 @@
-On this page you could find modules used in Cloud Commander.
+Cloud Commander consist from modules:
 
 * [flop](https://github.com/coderaiser/flop) - folder operations module
 * [util-io](https://github.com/coderaiser/util-io) - utilities for vanila js
