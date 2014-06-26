@@ -1,7 +1,8 @@
 Cloud Commander consist from modules:
 
 * [flop](https://github.com/coderaiser/flop) - folder operations module
+* [win32](https://github.com/coderaiser/win32) - windows specific node functions
 * [util-io](https://github.com/coderaiser/util-io) - utilities for vanila js
 * [pipe-io](https://github.com/coderaiser/pipe-io) - pipe streams and handle events
-* [format-io](https://github.com/coderaiser/format-io) - format size, permissions, etc. 
+* [format-io](https://github.com/coderaiser/format-io) - format size, permissions, etc
 * [trammel](https://github.com/coderaiser/trammel) - get directory size
