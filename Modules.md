@@ -1,6 +1,6 @@
 Cloud Commander consist from modules:
 
-* [console](https://github.com/cloudcmd/console) - Web console
+* [console](https://github.com/cloudcmd/console) - web console
 * [flop](https://github.com/coderaiser/flop) - folder operations module
 * [win32](https://github.com/coderaiser/win32) - windows specific node functions
 * [util-io](https://github.com/coderaiser/util-io) - utilities for vanila js
